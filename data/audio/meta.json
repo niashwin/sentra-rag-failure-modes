@@ -1,0 +1,402 @@
+[
+  {
+    "path": "data/audio/dog_00.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/dog_01.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/dog_02.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/dog_03.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/dog_04.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/dog_05.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/dog_06.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/dog_07.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/dog_08.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/dog_09.wav",
+    "label": "dog"
+  },
+  {
+    "path": "data/audio/chirping_birds_00.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/chirping_birds_01.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/chirping_birds_02.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/chirping_birds_03.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/chirping_birds_04.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/chirping_birds_05.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/chirping_birds_06.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/chirping_birds_07.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/chirping_birds_08.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/chirping_birds_09.wav",
+    "label": "chirping_birds"
+  },
+  {
+    "path": "data/audio/rain_00.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/rain_01.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/rain_02.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/rain_03.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/rain_04.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/rain_05.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/rain_06.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/rain_07.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/rain_08.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/rain_09.wav",
+    "label": "rain"
+  },
+  {
+    "path": "data/audio/sea_waves_00.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/sea_waves_01.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/sea_waves_02.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/sea_waves_03.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/sea_waves_04.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/sea_waves_05.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/sea_waves_06.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/sea_waves_07.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/sea_waves_08.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/sea_waves_09.wav",
+    "label": "sea_waves"
+  },
+  {
+    "path": "data/audio/thunderstorm_00.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/thunderstorm_01.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/thunderstorm_02.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/thunderstorm_03.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/thunderstorm_04.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/thunderstorm_05.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/thunderstorm_06.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/thunderstorm_07.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/thunderstorm_08.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/thunderstorm_09.wav",
+    "label": "thunderstorm"
+  },
+  {
+    "path": "data/audio/crying_baby_00.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/crying_baby_01.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/crying_baby_02.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/crying_baby_03.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/crying_baby_04.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/crying_baby_05.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/crying_baby_06.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/crying_baby_07.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/crying_baby_08.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/crying_baby_09.wav",
+    "label": "crying_baby"
+  },
+  {
+    "path": "data/audio/sneezing_00.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/sneezing_01.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/sneezing_02.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/sneezing_03.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/sneezing_04.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/sneezing_05.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/sneezing_06.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/sneezing_07.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/sneezing_08.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/sneezing_09.wav",
+    "label": "sneezing"
+  },
+  {
+    "path": "data/audio/clock_tick_00.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/clock_tick_01.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/clock_tick_02.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/clock_tick_03.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/clock_tick_04.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/clock_tick_05.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/clock_tick_06.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/clock_tick_07.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/clock_tick_08.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/clock_tick_09.wav",
+    "label": "clock_tick"
+  },
+  {
+    "path": "data/audio/helicopter_00.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/helicopter_01.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/helicopter_02.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/helicopter_03.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/helicopter_04.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/helicopter_05.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/helicopter_06.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/helicopter_07.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/helicopter_08.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/helicopter_09.wav",
+    "label": "helicopter"
+  },
+  {
+    "path": "data/audio/siren_00.wav",
+    "label": "siren"
+  },
+  {
+    "path": "data/audio/siren_01.wav",
+    "label": "siren"
+  },
+  {
+    "path": "data/audio/siren_02.wav",
+    "label": "siren"
+  },
+  {
+    "path": "data/audio/siren_03.wav",
+    "label": "siren"
+  },
+  {
+    "path": "data/audio/siren_04.wav",
+    "label": "siren"
+  },
+  {
+    "path": "data/audio/siren_05.wav",
+    "label": "siren"
+  },
+  {
+    "path": "data/audio/siren_06.wav",
+    "label": "siren"
+  },
+  {
+    "path": "data/audio/siren_07.wav",
+    "label": "siren"
+  },
+  {
+    "path": "data/audio/siren_08.wav",
+    "label": "siren"
+  },
+  {
+    "path": "data/audio/siren_09.wav",
+    "label": "siren"
+  }
+]

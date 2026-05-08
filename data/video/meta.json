@@ -1,0 +1,202 @@
+[
+  {
+    "path": "data/video/tench_fish_0.mp4",
+    "label": "tench_fish"
+  },
+  {
+    "path": "data/video/tench_fish_1.mp4",
+    "label": "tench_fish"
+  },
+  {
+    "path": "data/video/tench_fish_2.mp4",
+    "label": "tench_fish"
+  },
+  {
+    "path": "data/video/tench_fish_3.mp4",
+    "label": "tench_fish"
+  },
+  {
+    "path": "data/video/tench_fish_4.mp4",
+    "label": "tench_fish"
+  },
+  {
+    "path": "data/video/english_springer_dog_0.mp4",
+    "label": "english_springer_dog"
+  },
+  {
+    "path": "data/video/english_springer_dog_1.mp4",
+    "label": "english_springer_dog"
+  },
+  {
+    "path": "data/video/english_springer_dog_2.mp4",
+    "label": "english_springer_dog"
+  },
+  {
+    "path": "data/video/english_springer_dog_3.mp4",
+    "label": "english_springer_dog"
+  },
+  {
+    "path": "data/video/english_springer_dog_4.mp4",
+    "label": "english_springer_dog"
+  },
+  {
+    "path": "data/video/cassette_player_0.mp4",
+    "label": "cassette_player"
+  },
+  {
+    "path": "data/video/cassette_player_1.mp4",
+    "label": "cassette_player"
+  },
+  {
+    "path": "data/video/cassette_player_2.mp4",
+    "label": "cassette_player"
+  },
+  {
+    "path": "data/video/cassette_player_3.mp4",
+    "label": "cassette_player"
+  },
+  {
+    "path": "data/video/cassette_player_4.mp4",
+    "label": "cassette_player"
+  },
+  {
+    "path": "data/video/chainsaw_0.mp4",
+    "label": "chainsaw"
+  },
+  {
+    "path": "data/video/chainsaw_1.mp4",
+    "label": "chainsaw"
+  },
+  {
+    "path": "data/video/chainsaw_2.mp4",
+    "label": "chainsaw"
+  },
+  {
+    "path": "data/video/chainsaw_3.mp4",
+    "label": "chainsaw"
+  },
+  {
+    "path": "data/video/chainsaw_4.mp4",
+    "label": "chainsaw"
+  },
+  {
+    "path": "data/video/church_0.mp4",
+    "label": "church"
+  },
+  {
+    "path": "data/video/church_1.mp4",
+    "label": "church"
+  },
+  {
+    "path": "data/video/church_2.mp4",
+    "label": "church"
+  },
+  {
+    "path": "data/video/church_3.mp4",
+    "label": "church"
+  },
+  {
+    "path": "data/video/church_4.mp4",
+    "label": "church"
+  },
+  {
+    "path": "data/video/french_horn_0.mp4",
+    "label": "french_horn"
+  },
+  {
+    "path": "data/video/french_horn_1.mp4",
+    "label": "french_horn"
+  },
+  {
+    "path": "data/video/french_horn_2.mp4",
+    "label": "french_horn"
+  },
+  {
+    "path": "data/video/french_horn_3.mp4",
+    "label": "french_horn"
+  },
+  {
+    "path": "data/video/french_horn_4.mp4",
+    "label": "french_horn"
+  },
+  {
+    "path": "data/video/garbage_truck_0.mp4",
+    "label": "garbage_truck"
+  },
+  {
+    "path": "data/video/garbage_truck_1.mp4",
+    "label": "garbage_truck"
+  },
+  {
+    "path": "data/video/garbage_truck_2.mp4",
+    "label": "garbage_truck"
+  },
+  {
+    "path": "data/video/garbage_truck_3.mp4",
+    "label": "garbage_truck"
+  },
+  {
+    "path": "data/video/garbage_truck_4.mp4",
+    "label": "garbage_truck"
+  },
+  {
+    "path": "data/video/gas_pump_0.mp4",
+    "label": "gas_pump"
+  },
+  {
+    "path": "data/video/gas_pump_1.mp4",
+    "label": "gas_pump"
+  },
+  {
+    "path": "data/video/gas_pump_2.mp4",
+    "label": "gas_pump"
+  },
+  {
+    "path": "data/video/gas_pump_3.mp4",
+    "label": "gas_pump"
+  },
+  {
+    "path": "data/video/gas_pump_4.mp4",
+    "label": "gas_pump"
+  },
+  {
+    "path": "data/video/golf_ball_0.mp4",
+    "label": "golf_ball"
+  },
+  {
+    "path": "data/video/golf_ball_1.mp4",
+    "label": "golf_ball"
+  },
+  {
+    "path": "data/video/golf_ball_2.mp4",
+    "label": "golf_ball"
+  },
+  {
+    "path": "data/video/golf_ball_3.mp4",
+    "label": "golf_ball"
+  },
+  {
+    "path": "data/video/golf_ball_4.mp4",
+    "label": "golf_ball"
+  },
+  {
+    "path": "data/video/parachute_0.mp4",
+    "label": "parachute"
+  },
+  {
+    "path": "data/video/parachute_1.mp4",
+    "label": "parachute"
+  },
+  {
+    "path": "data/video/parachute_2.mp4",
+    "label": "parachute"
+  },
+  {
+    "path": "data/video/parachute_3.mp4",
+    "label": "parachute"
+  },
+  {
+    "path": "data/video/parachute_4.mp4",
+    "label": "parachute"
+  }
+]

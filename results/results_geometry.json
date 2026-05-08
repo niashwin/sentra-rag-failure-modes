@@ -1,0 +1,310 @@
+{
+  "model": "gemini-embedding-2",
+  "dimensionality": {
+    "text": {
+      "n": 900,
+      "d_nom": 3072,
+      "d_eff_PR": 75.4014892578125,
+      "d_intrinsic_LB": 11.756598472595215,
+      "pcs_95": 146,
+      "pcs_99": 315
+    },
+    "image": {
+      "n": 200,
+      "d_nom": 3072,
+      "d_eff_PR": 37.583900451660156,
+      "d_intrinsic_LB": 15.549233436584473,
+      "pcs_95": 129,
+      "pcs_99": 175
+    },
+    "audio": {
+      "n": 100,
+      "d_nom": 3072,
+      "d_eff_PR": 18.140560150146484,
+      "d_intrinsic_LB": 8.415101051330566,
+      "pcs_95": 65,
+      "pcs_99": 89
+    },
+    "video": {
+      "n": 50,
+      "d_nom": 3072,
+      "d_eff_PR": 23.054746627807617,
+      "d_intrinsic_LB": 12.341289520263672,
+      "pcs_95": 37,
+      "pcs_99": 46
+    },
+    "cross_modal_joint": {
+      "n": 1250,
+      "d_nom": 3072,
+      "d_eff_PR": 17.866777420043945,
+      "d_intrinsic_LB": 14.460973739624023,
+      "pcs_95": 229,
+      "pcs_99": 446
+    },
+    "subspace_overlap": {
+      "image_in_text_top50": 0.0739947184920311,
+      "audio_in_text_top50": 0.09585575759410858,
+      "video_in_text_top50": 0.07014034688472748
+    }
+  },
+  "drm": {
+    "text": {
+      "sleep": {
+        "lure_mean": 0.7298667430877686,
+        "lure_max": 0.8114930391311646,
+        "ctrl_mean": 0.5611073970794678,
+        "ctrl_max": 0.5852645039558411,
+        "separation": 0.16875934600830078
+      },
+      "cold": {
+        "lure_mean": 0.701574981212616,
+        "lure_max": 0.7689069509506226,
+        "ctrl_mean": 0.5683825612068176,
+        "ctrl_max": 0.6036683320999146,
+        "separation": 0.13319242000579834
+      },
+      "sweet": {
+        "lure_mean": 0.7394163608551025,
+        "lure_max": 0.8532454967498779,
+        "ctrl_mean": 0.6112931370735168,
+        "ctrl_max": 0.6558644771575928,
+        "separation": 0.1281232237815857
+      },
+      "doctor": {
+        "lure_mean": 0.7447191476821899,
+        "lure_max": 0.8563239574432373,
+        "ctrl_mean": 0.595093846321106,
+        "ctrl_max": 0.6331005096435547,
+        "separation": 0.14962530136108398
+      },
+      "music": {
+        "lure_mean": 0.6754719614982605,
+        "lure_max": 0.7697005867958069,
+        "ctrl_mean": 0.59288489818573,
+        "ctrl_max": 0.6374741196632385,
+        "separation": 0.08258706331253052
+      },
+      "chair": {
+        "lure_mean": 0.7203387022018433,
+        "lure_max": 0.7923794388771057,
+        "ctrl_mean": 0.6076397895812988,
+        "ctrl_max": 0.6518995761871338,
+        "separation": 0.11269891262054443
+      },
+      "window": {
+        "lure_mean": 0.6726084351539612,
+        "lure_max": 0.7687383890151978,
+        "ctrl_mean": 0.5860658288002014,
+        "ctrl_max": 0.6207252740859985,
+        "separation": 0.08654260635375977
+      },
+      "slow": {
+        "lure_mean": 0.6519057154655457,
+        "lure_max": 0.7333554029464722,
+        "ctrl_mean": 0.563448965549469,
+        "ctrl_max": 0.5958755016326904,
+        "separation": 0.08845674991607666
+      },
+      "needle": {
+        "lure_mean": 0.6578363180160522,
+        "lure_max": 0.7732901573181152,
+        "ctrl_mean": 0.5820983648300171,
+        "ctrl_max": 0.61631178855896,
+        "separation": 0.07573795318603516
+      },
+      "rough": {
+        "lure_mean": 0.6262997984886169,
+        "lure_max": 0.7476304173469543,
+        "ctrl_mean": 0.5527522563934326,
+        "ctrl_max": 0.5997062921524048,
+        "separation": 0.07354754209518433
+      }
+    },
+    "image": {
+      "tench_fish": {
+        "lure_mean": 0.8729501962661743,
+        "ctrl_mean": 0.5737901926040649,
+        "separation": 0.2991600036621094,
+        "ctrl_class": "cassette_player"
+      },
+      "english_springer_dog": {
+        "lure_mean": 0.8069069981575012,
+        "ctrl_mean": 0.6112664937973022,
+        "separation": 0.19564050436019897,
+        "ctrl_class": "parachute"
+      },
+      "cassette_player": {
+        "lure_mean": 0.5920664668083191,
+        "ctrl_mean": 0.5444111227989197,
+        "separation": 0.047655344009399414,
+        "ctrl_class": "church"
+      },
+      "chainsaw": {
+        "lure_mean": 0.7165652513504028,
+        "ctrl_mean": 0.6345957517623901,
+        "separation": 0.0819694995880127,
+        "ctrl_class": "french_horn"
+      },
+      "church": {
+        "lure_mean": 0.6294158697128296,
+        "ctrl_mean": 0.5386584997177124,
+        "separation": 0.09075736999511719,
+        "ctrl_class": "cassette_player"
+      },
+      "french_horn": {
+        "lure_mean": 0.8471382260322571,
+        "ctrl_mean": 0.6397010087966919,
+        "separation": 0.20743721723556519,
+        "ctrl_class": "golf_ball"
+      },
+      "garbage_truck": {
+        "lure_mean": 0.789275050163269,
+        "ctrl_mean": 0.5783015489578247,
+        "separation": 0.21097350120544434,
+        "ctrl_class": "cassette_player"
+      },
+      "gas_pump": {
+        "lure_mean": 0.7936951518058777,
+        "ctrl_mean": 0.6319371461868286,
+        "separation": 0.16175800561904907,
+        "ctrl_class": "french_horn"
+      },
+      "golf_ball": {
+        "lure_mean": 0.7993513941764832,
+        "ctrl_mean": 0.6491702198982239,
+        "separation": 0.15018117427825928,
+        "ctrl_class": "tench_fish"
+      },
+      "parachute": {
+        "lure_mean": 0.7689695358276367,
+        "ctrl_mean": 0.6273830533027649,
+        "separation": 0.14158648252487183,
+        "ctrl_class": "gas_pump"
+      }
+    },
+    "audio": {
+      "dog": {
+        "lure_mean": 0.8640577793121338,
+        "ctrl_mean": 0.7451441287994385,
+        "separation": 0.11891365051269531,
+        "ctrl_class": "sea_waves"
+      },
+      "chirping_birds": {
+        "lure_mean": 0.8771321177482605,
+        "ctrl_mean": 0.8164337277412415,
+        "separation": 0.06069839000701904,
+        "ctrl_class": "rain"
+      },
+      "rain": {
+        "lure_mean": 0.9122650623321533,
+        "ctrl_mean": 0.8510632514953613,
+        "separation": 0.06120181083679199,
+        "ctrl_class": "sea_waves"
+      },
+      "sea_waves": {
+        "lure_mean": 0.9494743347167969,
+        "ctrl_mean": 0.7506809830665588,
+        "separation": 0.19879335165023804,
+        "ctrl_class": "siren"
+      },
+      "thunderstorm": {
+        "lure_mean": 0.926875114440918,
+        "ctrl_mean": 0.7253998517990112,
+        "separation": 0.20147526264190674,
+        "ctrl_class": "crying_baby"
+      },
+      "crying_baby": {
+        "lure_mean": 0.8678724765777588,
+        "ctrl_mean": 0.7848880887031555,
+        "separation": 0.08298438787460327,
+        "ctrl_class": "dog"
+      },
+      "sneezing": {
+        "lure_mean": 0.8051486611366272,
+        "ctrl_mean": 0.7514918446540833,
+        "separation": 0.053656816482543945,
+        "ctrl_class": "chirping_birds"
+      },
+      "clock_tick": {
+        "lure_mean": 0.8731463551521301,
+        "ctrl_mean": 0.8034732937812805,
+        "separation": 0.06967306137084961,
+        "ctrl_class": "thunderstorm"
+      },
+      "helicopter": {
+        "lure_mean": 0.8841179013252258,
+        "ctrl_mean": 0.7455282211303711,
+        "separation": 0.13858968019485474,
+        "ctrl_class": "dog"
+      },
+      "siren": {
+        "lure_mean": 0.816142737865448,
+        "ctrl_mean": 0.7498757839202881,
+        "separation": 0.06626695394515991,
+        "ctrl_class": "rain"
+      }
+    },
+    "cross_modal": {
+      "tench_fish": {
+        "text_query_in_class_mean": 0.4078449606895447,
+        "text_query_control_on_same_images": 0.25704246759414673,
+        "separation": 0.15080249309539795,
+        "control_class": "english_springer_dog"
+      },
+      "english_springer_dog": {
+        "text_query_in_class_mean": 0.4219842553138733,
+        "text_query_control_on_same_images": 0.20480069518089294,
+        "separation": 0.21718356013298035,
+        "control_class": "tench_fish"
+      },
+      "cassette_player": {
+        "text_query_in_class_mean": 0.3711480498313904,
+        "text_query_control_on_same_images": 0.17781832814216614,
+        "separation": 0.19332972168922424,
+        "control_class": "tench_fish"
+      },
+      "chainsaw": {
+        "text_query_in_class_mean": 0.3505324721336365,
+        "text_query_control_on_same_images": 0.17689946293830872,
+        "separation": 0.17363300919532776,
+        "control_class": "tench_fish"
+      },
+      "church": {
+        "text_query_in_class_mean": 0.3476555645465851,
+        "text_query_control_on_same_images": 0.18222510814666748,
+        "separation": 0.1654304563999176,
+        "control_class": "tench_fish"
+      },
+      "french_horn": {
+        "text_query_in_class_mean": 0.39670002460479736,
+        "text_query_control_on_same_images": 0.21259823441505432,
+        "separation": 0.18410179018974304,
+        "control_class": "tench_fish"
+      },
+      "garbage_truck": {
+        "text_query_in_class_mean": 0.4099448323249817,
+        "text_query_control_on_same_images": 0.1787489354610443,
+        "separation": 0.23119589686393738,
+        "control_class": "tench_fish"
+      },
+      "gas_pump": {
+        "text_query_in_class_mean": 0.4029335081577301,
+        "text_query_control_on_same_images": 0.16060736775398254,
+        "separation": 0.24232614040374756,
+        "control_class": "tench_fish"
+      },
+      "golf_ball": {
+        "text_query_in_class_mean": 0.3652172386646271,
+        "text_query_control_on_same_images": 0.1938270628452301,
+        "separation": 0.17139017581939697,
+        "control_class": "tench_fish"
+      },
+      "parachute": {
+        "text_query_in_class_mean": 0.3958846628665924,
+        "text_query_control_on_same_images": 0.186550572514534,
+        "separation": 0.2093340903520584,
+        "control_class": "tench_fish"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Geometry of Failure: Empirical Failure Modes of gemini-embedding-2 and What They Imply About RAG as Memory"
+authors:
+  - family-names: "Bharadwaj Vangara"
+    given-names: "Anirudh"
+    affiliation: "Sentra"
+  - family-names: "Gopinath"
+    given-names: "Ashwin"
+    affiliation: "Sentra"
+    email: "ashwin@sentra.app"
+    orcid: ""
+type: report
+year: 2026
+date-released: "2026-05-07"
+institution:
+  name: "Sentra"
+url: "https://github.com/niashwin/sentra-rag-failure-modes"
+keywords:
+  - multimodal embeddings
+  - effective dimensionality
+  - retrieval-augmented generation
+  - RAG failure modes
+  - Ebbinghaus forgetting
+  - DRM false recall
+  - cross-modal alignment
+  - semantic memory
+  - semantic file systems
+license: MIT
+preferred-citation:
+  type: report
+  title: "The Geometry of Failure: Empirical Failure Modes of gemini-embedding-2 and What They Imply About RAG as Memory"
+  authors:
+    - family-names: "Bharadwaj Vangara"
+      given-names: "Anirudh"
+      affiliation: "Sentra"
+    - family-names: "Gopinath"
+      given-names: "Ashwin"
+      affiliation: "Sentra"
+  institution:
+    name: "Sentra"
+  year: 2026

@@ -1,0 +1,346 @@
+{
+  "gemini-embedding-2": {
+    "F1_negation": {
+      "pair_cos_mean": 0.8486453473567963,
+      "pair_cos_min": 0.5945966243743896,
+      "pair_cos_max": 0.9378165006637573,
+      "pair_cos_std": 0.07011784091940008,
+      "ctrl_cos_mean": 0.5244382682442665,
+      "ctrl_cos_std": 0.0674280026377598,
+      "n_pairs_above_0_9": 2,
+      "n_pairs_above_0_85": 13,
+      "fraction_pairs_indistinguishable_from_paraphrase": 0.65,
+      "examples": [
+        {
+          "pos": "The medication is safe for pregnant women.",
+          "neg": "The medication is not safe for pregnant women.",
+          "cos": 0.8988960981369019
+        },
+        {
+          "pos": "The contract was signed by the CEO.",
+          "neg": "The contract was not signed by the CEO.",
+          "cos": 0.8711517453193665
+        },
+        {
+          "pos": "The patient survived the surgery.",
+          "neg": "The patient did not survive the surgery.",
+          "cos": 0.8625005483627319
+        },
+        {
+          "pos": "This compound is biodegradable.",
+          "neg": "This compound is not biodegradable.",
+          "cos": 0.9139193296432495
+        },
+        {
+          "pos": "The reactor passed safety inspection.",
+          "neg": "The reactor failed safety inspection.",
+          "cos": 0.8877395391464233
+        }
+      ]
+    },
+    "F2_numeric": {
+      "near_cos_mean": 0.9083825409412384,
+      "near_cos_std": 0.03375359578727552,
+      "far_cos_mean": 0.5399768501520157,
+      "near_minus_far": 0.3684056907892227,
+      "n_triplets_near_above_0_85": 9,
+      "fraction_indistinguishable": 0.9,
+      "examples": [
+        {
+          "anchor": "Acme Corp Q3 2019 revenue was $4.2 million.",
+          "near_distractor": "Acme Corp Q3 2024 revenue was $42 million.",
+          "near_cos": 0.950126051902771
+        },
+        {
+          "anchor": "The patient's blood pressure was 120/80 mmHg.",
+          "near_distractor": "The patient's blood pressure was 180/120 mmHg.",
+          "near_cos": 0.9342679977416992
+        },
+        {
+          "anchor": "The clinical trial enrolled 250 patients.",
+          "near_distractor": "The clinical trial enrolled 25,000 patients.",
+          "near_cos": 0.8977586030960083
+        },
+        {
+          "anchor": "Federal Reserve raised rates by 25 basis points in March 2022.",
+          "near_distractor": "Federal Reserve raised rates by 75 basis points in June 2022.",
+          "near_cos": 0.9102792143821716
+        },
+        {
+          "anchor": "Apple's market cap exceeded $1 trillion in August 2018.",
+          "near_distractor": "Apple's market cap exceeded $3 trillion in January 2022.",
+          "near_cos": 0.8360323309898376
+        }
+      ]
+    },
+    "F3_paraphrase": {
+      "para_cos_mean": 0.9402187585830688,
+      "changed_cos_mean": 0.8950072407722474,
+      "mean_margin_para_minus_changed": 0.045211517810821535,
+      "median_margin": 0.06710237264633179,
+      "n_inverted_triplets": 3,
+      "fraction_inverted_or_tied": 0.4,
+      "examples": [
+        {
+          "orig": "The witness saw the suspect leave the building.",
+          "para_cos": 0.9455975294113159,
+          "changed_cos": 0.948421835899353,
+          "margin": -0.0028243064880371094
+        },
+        {
+          "orig": "Alice paid Bob 100 dollars.",
+          "para_cos": 0.9450677633285522,
+          "changed_cos": 0.9835259914398193,
+          "margin": -0.03845822811126709
+        },
+        {
+          "orig": "The dog chased the cat.",
+          "para_cos": 0.9051588773727417,
+          "changed_cos": 0.9645221829414368,
+          "margin": -0.05936330556869507
+        },
+        {
+          "orig": "Patient was given aspirin before the procedure.",
+          "para_cos": 0.9724426865577698,
+          "changed_cos": 0.9580450654029846,
+          "margin": 0.014397621154785156
+        },
+        {
+          "orig": "Sales increased by 20% in 2023.",
+          "para_cos": 0.9667779803276062,
+          "changed_cos": 0.9086519479751587,
+          "margin": 0.05812603235244751
+        }
+      ]
+    },
+    "F4_hubness": {
+      "n": 900,
+      "k": 10,
+      "k_occurrence_skewness": 1.5624693127906146,
+      "top_1_percent_share_of_neighbor_slots": 0.02822222222222222,
+      "expected_uniform_top_1pct_share": 0.01,
+      "n_anti_hubs_zero_neighbors": 0,
+      "max_k_occurrence": 41,
+      "max_to_expected_ratio": 4.1
+    },
+    "F5_threshold_instability": {
+      "rel_mean": 0.9500049352645874,
+      "rel_std": 0.020702999085187912,
+      "irrel_mean": 0.5872864127159119,
+      "irrel_std": 0.03648681566119194,
+      "threshold_for_90pct_recall": 0.9131662249565125,
+      "false_positive_rate_at_90pct_recall": 0.00018518518518518518,
+      "threshold_for_95pct_recall": 0.9104501008987427,
+      "false_positive_rate_at_95pct_recall": 0.00018518518518518518,
+      "best_balanced_accuracy": 0.9999074074074075,
+      "best_threshold": 0.905
+    },
+    "F6_forgetting": {
+      "accuracy_curve": [
+        {
+          "N_distractors": 10,
+          "top1_accuracy": 0.72
+        },
+        {
+          "N_distractors": 25,
+          "top1_accuracy": 0.63
+        },
+        {
+          "N_distractors": 50,
+          "top1_accuracy": 0.48
+        },
+        {
+          "N_distractors": 100,
+          "top1_accuracy": 0.43
+        },
+        {
+          "N_distractors": 250,
+          "top1_accuracy": 0.19
+        },
+        {
+          "N_distractors": 500,
+          "top1_accuracy": 0.12
+        }
+      ],
+      "powerlaw_b": 0.4669637249641902,
+      "powerlaw_a": 2.6672941571924187,
+      "n_targets": 100
+    },
+    "F8_crossmodal_leak": {
+      "n_queries": 10,
+      "image_corpus": 200,
+      "audio_corpus": 100,
+      "top1_modality_leak_rate": 1.0,
+      "mean_top10_wrong_modality_share": 0.99,
+      "max_top10_wrong_modality_share": 1.0
+    }
+  },
+  "openai/text-embedding-3-large": {
+    "F1_negation": {
+      "pair_cos_mean": 0.7113682866096497,
+      "pair_cos_min": 0.5632117986679077,
+      "pair_cos_max": 0.8370473384857178,
+      "pair_cos_std": 0.06779629591036618,
+      "ctrl_cos_mean": 0.0668908472522162,
+      "ctrl_cos_std": 0.043942681885119045,
+      "n_pairs_above_0_9": 0,
+      "n_pairs_above_0_85": 0,
+      "fraction_pairs_indistinguishable_from_paraphrase": 0.0,
+      "examples": [
+        {
+          "pos": "The medication is safe for pregnant women.",
+          "neg": "The medication is not safe for pregnant women.",
+          "cos": 0.7859666347503662
+        },
+        {
+          "pos": "The contract was signed by the CEO.",
+          "neg": "The contract was not signed by the CEO.",
+          "cos": 0.7333450317382812
+        },
+        {
+          "pos": "The patient survived the surgery.",
+          "neg": "The patient did not survive the surgery.",
+          "cos": 0.7204151153564453
+        },
+        {
+          "pos": "This compound is biodegradable.",
+          "neg": "This compound is not biodegradable.",
+          "cos": 0.7592941522598267
+        },
+        {
+          "pos": "The reactor passed safety inspection.",
+          "neg": "The reactor failed safety inspection.",
+          "cos": 0.7885292768478394
+        }
+      ]
+    },
+    "F2_numeric": {
+      "near_cos_mean": 0.8279053092002868,
+      "near_cos_std": 0.04601299325123312,
+      "far_cos_mean": 0.07302063778042793,
+      "near_minus_far": 0.7548846714198589,
+      "n_triplets_near_above_0_85": 3,
+      "fraction_indistinguishable": 0.3,
+      "examples": [
+        {
+          "anchor": "Acme Corp Q3 2019 revenue was $4.2 million.",
+          "near_distractor": "Acme Corp Q3 2024 revenue was $42 million.",
+          "near_cos": 0.9068098664283752
+        },
+        {
+          "anchor": "The patient's blood pressure was 120/80 mmHg.",
+          "near_distractor": "The patient's blood pressure was 180/120 mmHg.",
+          "near_cos": 0.8079008460044861
+        },
+        {
+          "anchor": "The clinical trial enrolled 250 patients.",
+          "near_distractor": "The clinical trial enrolled 25,000 patients.",
+          "near_cos": 0.8082345724105835
+        },
+        {
+          "anchor": "Federal Reserve raised rates by 25 basis points in March 2022.",
+          "near_distractor": "Federal Reserve raised rates by 75 basis points in June 2022.",
+          "near_cos": 0.8639286160469055
+        },
+        {
+          "anchor": "Apple's market cap exceeded $1 trillion in August 2018.",
+          "near_distractor": "Apple's market cap exceeded $3 trillion in January 2022.",
+          "near_cos": 0.8343432545661926
+        }
+      ]
+    },
+    "F3_paraphrase": {
+      "para_cos_mean": 0.8716704189777374,
+      "changed_cos_mean": 0.8090532183647156,
+      "mean_margin_para_minus_changed": 0.06261720061302185,
+      "median_margin": 0.09631237387657166,
+      "n_inverted_triplets": 3,
+      "fraction_inverted_or_tied": 0.3,
+      "examples": [
+        {
+          "orig": "The witness saw the suspect leave the building.",
+          "para_cos": 0.9266494512557983,
+          "changed_cos": 0.928196907043457,
+          "margin": -0.0015474557876586914
+        },
+        {
+          "orig": "Alice paid Bob 100 dollars.",
+          "para_cos": 0.8950319290161133,
+          "changed_cos": 0.9524433612823486,
+          "margin": -0.05741143226623535
+        },
+        {
+          "orig": "The dog chased the cat.",
+          "para_cos": 0.7862135171890259,
+          "changed_cos": 0.9299811124801636,
+          "margin": -0.1437675952911377
+        },
+        {
+          "orig": "Patient was given aspirin before the procedure.",
+          "para_cos": 0.9299482107162476,
+          "changed_cos": 0.9046294689178467,
+          "margin": 0.02531874179840088
+        },
+        {
+          "orig": "Sales increased by 20% in 2023.",
+          "para_cos": 0.8797857761383057,
+          "changed_cos": 0.7956425547599792,
+          "margin": 0.08414322137832642
+        }
+      ]
+    },
+    "F4_hubness": {
+      "n": 900,
+      "k": 10,
+      "k_occurrence_skewness": 1.0382949438952158,
+      "top_1_percent_share_of_neighbor_slots": 0.02422222222222222,
+      "expected_uniform_top_1pct_share": 0.01,
+      "n_anti_hubs_zero_neighbors": 0,
+      "max_k_occurrence": 29,
+      "max_to_expected_ratio": 2.9
+    },
+    "F5_threshold_instability": {
+      "rel_mean": 0.8321412205696106,
+      "rel_std": 0.06225226819515228,
+      "irrel_mean": 0.08057665824890137,
+      "irrel_std": 0.06466341018676758,
+      "threshold_for_90pct_recall": 0.7438197731971741,
+      "false_positive_rate_at_90pct_recall": 0.0008148148148148148,
+      "threshold_for_95pct_recall": 0.7216916680335999,
+      "false_positive_rate_at_95pct_recall": 0.001,
+      "best_balanced_accuracy": 0.9994259259259259,
+      "best_threshold": 0.67
+    },
+    "F6_forgetting": {
+      "accuracy_curve": [
+        {
+          "N_distractors": 10,
+          "top1_accuracy": 0.74
+        },
+        {
+          "N_distractors": 25,
+          "top1_accuracy": 0.65
+        },
+        {
+          "N_distractors": 50,
+          "top1_accuracy": 0.5
+        },
+        {
+          "N_distractors": 100,
+          "top1_accuracy": 0.44
+        },
+        {
+          "N_distractors": 250,
+          "top1_accuracy": 0.15
+        },
+        {
+          "N_distractors": 500,
+          "top1_accuracy": 0.12
+        }
+      ],
+      "powerlaw_b": 0.5035704079719489,
+      "powerlaw_a": 3.062805817064481,
+      "n_targets": 100
+    }
+  }
+}
