@@ -97,7 +97,7 @@ ax.axhline(0.5, color="gray", linestyle=":", alpha=0.5, label="human b ≈ 0.5 r
 ax.set_xscale("log"); ax.set_yscale("log")
 ax.set_xlabel("Number of semantic-distractor competitors (log scale)")
 ax.set_ylabel("Top-1 retrieval accuracy (log scale)")
-ax.set_title("F6: Forgetting under corpus growth — power-law decay\n"
+ax.set_title("F6: Forgetting under corpus growth, power-law decay\n"
              "(b ≈ 0.5 is the human Ebbinghaus exponent)", fontsize=12)
 ax.legend(loc="lower left")
 ax.grid(True, which="both", alpha=0.3)
@@ -131,7 +131,7 @@ for ax, name, color in [(axes[0], "gemini-embedding-2", GEM_COLOR),
     ax.set_ylabel("Density")
     ax.legend(loc="upper left", fontsize=9)
     ax.set_xlim(min(ir_mu - 4*ir_sd, 0.0), 1.0)
-plt.suptitle("F5: Threshold instability — Gemini-2's 'irrelevant' cosine baseline is 7× higher than OpenAI's",
+plt.suptitle("F5: Threshold instability. Gemini-2's 'irrelevant' cosine baseline is 7x higher than OpenAI's",
              fontsize=13, fontweight="bold", y=1.02)
 plt.tight_layout()
 plt.savefig(OUT / "fig_C_threshold.png", dpi=160, bbox_inches="tight")

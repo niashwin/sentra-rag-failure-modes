@@ -62,12 +62,12 @@ axes[1].axhline(0.95, color='red', ls='--', alpha=0.6, label='95% variance')
 axes[1].axvline(3072, color='black', ls=':', alpha=0.5)
 axes[1].set_xscale('log')
 axes[1].set_xlabel('Number of principal components'); axes[1].set_ylabel('Cumulative variance')
-axes[1].set_title('Cumulative variance: 95% reached with ~40–150 PCs (claimed 3072)')
+axes[1].set_title('Cumulative variance: 95% reached with ~40 to 150 PCs (claimed 3072)')
 axes[1].legend(loc='lower right', fontsize=9)
 axes[1].grid(alpha=0.3, which='both')
 axes[1].set_ylim(0, 1.02)
 
-plt.suptitle('Gemini Embedding 2 — the 3072-dimensional claim collapses in every modality',
+plt.suptitle('Gemini Embedding 2: the 3072-dimensional claim collapses in every modality',
              fontsize=13, y=1.02, fontweight='bold')
 plt.tight_layout()
 plt.savefig(OUT / 'fig1_spectrum.png', dpi=180, bbox_inches='tight')
@@ -90,7 +90,7 @@ ax.axhline(3072, color='red', ls='--', label='Nominal dim = 3072', lw=2)
 ax.set_yscale('log')
 ax.set_xticks(x); ax.set_xticklabels(names)
 ax.set_ylabel('Effective dimensions (log scale)')
-ax.set_title('Gemini Embedding 2 — advertised 3072d, actually uses 18–75 dimensions across every modality')
+ax.set_title('Gemini Embedding 2: advertised 3072d, actually uses 18 to 75 dimensions across every modality')
 ax.legend(loc='upper right')
 for bars, vals in [(b1, prs), (b2, lbs)]:
     for bar, v in zip(bars, vals):
@@ -133,7 +133,7 @@ plot_drm(axes[0,1], res['drm']['image'],       'Image DRM (10 Imagenette classes
 plot_drm(axes[1,0], res['drm']['audio'],       'Audio DRM (10 ESC-50 sound classes)')
 plot_drm(axes[1,1], res['drm']['cross_modal'], 'Cross-modal DRM: text query → image set', xlab='cosine similarity')
 
-plt.suptitle('Gemini Embedding 2 — false recall reproduces in every modality Google advertises',
+plt.suptitle('Gemini Embedding 2: false recall reproduces in every modality',
              fontsize=13, fontweight='bold', y=1.00)
 plt.tight_layout()
 plt.savefig(OUT / 'fig3_drm.png', dpi=180, bbox_inches='tight')
